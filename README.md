@@ -10,6 +10,11 @@ Looking through the course guide currently
 ## Completed Courses
 This is a list of all my completed projects, organised by the most recent one.
 
+### Learn Go - 2026/12/04
+https://www.boot.dev/courses/learn-golang
+
+An introduction to the Go language, with a few different projects within this directory. Time to give this a Go.
+
 ### Asteroids - 2026/09/04
 https://www.boot.dev/courses/build-asteroids-python
 
