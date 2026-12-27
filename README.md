@@ -10,6 +10,11 @@ Looking through the course guide currently
 ## Completed Courses
 This is a list of all my completed projects, organised by the most recent one.
 
+### Build a Pokedex in Go - 2026/12/27
+https://www.boot.dev/courses/build-pokedex-cli-golang
+
+A desceptivly named project, built a mini Pokemon catching game instead. Boot.Dev used Confusion, it was super effective.
+
 ### Learn Go - 2026/12/04
 https://www.boot.dev/courses/learn-golang
 
