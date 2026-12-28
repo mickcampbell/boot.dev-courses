@@ -4,8 +4,8 @@ https://www.boot.dev/
 ## Course In Progress
 This is the project I am currently working on
 
-Looking through the course guide currently
-
+### Learn HTTP Servers
+https://www.boot.dev/courses/learn-http-servers-golang
 
 ## Completed Courses
 This is a list of all my completed projects, organised by the most recent one.
